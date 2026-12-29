@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/exams/static/css/main.2ef6ead8.css",
+    "main.js": "/exams/static/js/main.e0837073.js",
+    "static/js/238.6aa99ae8.chunk.js": "/exams/static/js/238.6aa99ae8.chunk.js",
+    "static/media/user.svg": "/exams/static/media/user.07b8f5eb3bd18f2cf0ea14a16c7beea8.svg",
+    "static/media/email.svg": "/exams/static/media/email.b9b32ebe5f1973ada6e701d5c9af4914.svg",
+    "static/media/close.svg": "/exams/static/media/close.e5dc2726bb5c9ca2f4b5.svg",
+    "static/media/password.svg": "/exams/static/media/password.e7d96b885667ee84356bdc6555d5a110.svg",
+    "index.html": "/exams/index.html",
+    "static/media/check.svg": "/exams/static/media/check.9c6231f9da03af5f0a5b.svg",
+    "static/media/logo.svg": "/exams/static/media/logo.86069de4adcdb8b28d012671f69763d8.svg",
+    "static/media/tik.svg": "/exams/static/media/tik.02de272a9323ceb46038.svg",
+    "main.2ef6ead8.css.map": "/exams/static/css/main.2ef6ead8.css.map",
+    "main.e0837073.js.map": "/exams/static/js/main.e0837073.js.map",
+    "238.6aa99ae8.chunk.js.map": "/exams/static/js/238.6aa99ae8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2ef6ead8.css",
+    "static/js/main.e0837073.js"
+  ]
+}
